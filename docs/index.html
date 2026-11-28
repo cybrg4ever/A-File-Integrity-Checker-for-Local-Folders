@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>File Integrity Checker</title><link rel="stylesheet" href="style.css"><script type="module" src="app.mjs"></script></head>
+<body><header><span class="mark" aria-hidden="true">#</span> Integrity lab</header><main>
+<h1>File integrity checker</h1><p class="lead">Compare two versions of a file set. See what changed, even when the filenames and sizes stayed the same.</p>
+<section><h2>Compare files</h2><p>Choose the original files and their current versions. Hashes are calculated on your device. Leave a set empty to represent an empty folder.</p>
+<div class="pair"><label>Original files<input id="original" type="file" multiple></label><label>Current files<input id="current" type="file" multiple></label></div>
+<div class="actions"><button id="compare">Compare files</button><button id="example" class="secondary">Try sample files</button></div></section>
+<section aria-live="polite"><h2>Comparison report</h2><p id="status">Choose files or run the sample to see a report.</p><ul id="changes"></ul></section>
+</main><footer>SHA-256 &nbsp; / &nbsp; Browser edition</footer></body></html>
