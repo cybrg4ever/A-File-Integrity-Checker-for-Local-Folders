@@ -1,0 +1,10 @@
+Scenario,Expected,SHA-256 observed,Size observed,SHA-256 match,Size match
+Unchanged control,No changes,No changes,No changes,True,True
+Equal-size text edit,Modified a.txt,Modified a.txt,No changes,True,False
+File grows,Modified a.txt,Modified a.txt,Modified a.txt,True,True
+Empty file added,Added c.txt,Added c.txt,Added c.txt,True,True
+File deleted,Deleted b.bin,Deleted b.bin,Deleted b.bin,True,True
+File renamed,"Deleted b.bin, Added c.bin","Deleted b.bin, Added c.bin","Deleted b.bin, Added c.bin",True,True
+Binary tail edit,Modified b.bin,Modified b.bin,No changes,True,False
+Mixed changes,"Modified a.txt, Deleted b.bin, Added c.txt","Modified a.txt, Deleted b.bin, Added c.txt","Deleted b.bin, Added c.txt",True,False
+Empty folder control,No changes,No changes,No changes,True,True
